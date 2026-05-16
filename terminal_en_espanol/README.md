@@ -1,4 +1,4 @@
-# Terminal Pro en Español 🖥️
+# Terminal en Español 🖥️
 
 Terminal de Windows completamente en español, con GUI profesional,
 múltiples pestañas, temas, autocompletado y más de 100 comandos.
